@@ -1,5 +1,7 @@
 package medisys.model;
 
+import medisys.model.enums.Identifiable;
+
 public class Prescription implements Identifiable {
     private final String id;
     private final String appointmentId;

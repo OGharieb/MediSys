@@ -1,5 +1,7 @@
 package medisys.model;
 
+import medisys.model.enums.Identifiable;
+
 public class Medicine implements Identifiable {
     private final String id;
     private String name;

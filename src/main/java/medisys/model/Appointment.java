@@ -4,6 +4,7 @@ import java.time.LocalDate;
 import java.time.LocalTime;
 
 import medisys.model.enums.AppointmentStatus;
+import medisys.model.enums.Identifiable;
 import medisys.model.enums.Priority;
 public class Appointment implements Identifiable {
     private final String id;

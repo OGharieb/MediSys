@@ -2,7 +2,7 @@ package medisys.repository;
 
 import java.util.List;
 
-import medisys.model.Identifiable;
+import medisys.model.enums.Identifiable;
 
 public interface Repository<T extends Identifiable> {
     List<T> findAll();

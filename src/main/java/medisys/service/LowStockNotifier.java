@@ -24,4 +24,7 @@ public class LowStockNotifier implements StockObserver {
     public void clearAlerts() {
         alerts.clear();
     }
+    public void clearAlertFor(String medicineName) {
+        alerts.removeIf(msg -> msg.contains(medicineName));
+    }
 }

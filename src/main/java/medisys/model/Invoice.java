@@ -2,6 +2,7 @@ package medisys.model;
 
 import java.time.LocalDate;
 
+import medisys.model.enums.Identifiable;
 import medisys.model.enums.InvoiceStatus;
 
 public class Invoice implements Identifiable {

@@ -9,7 +9,7 @@ import java.io.ObjectOutputStream;
 import java.util.ArrayList;
 import java.util.List;
 
-import medisys.model.Identifiable;
+import medisys.model.enums.Identifiable;
 
 public class BinaryRepository<T extends Identifiable> implements Repository<T> {
     private final File file;

@@ -2,6 +2,8 @@ package medisys.model;
 
 import java.time.LocalDate;
 
+import medisys.model.enums.Identifiable;
+
 public class Patient implements Identifiable {
     private final String id;
     private String name;

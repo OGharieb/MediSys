@@ -1,7 +1,7 @@
 package medisys.model.user;
 import java.util.Set;
 
-import medisys.model.Identifiable;
+import medisys.model.enums.Identifiable;
 import medisys.model.enums.Permission;
 import medisys.model.enums.Role;
 

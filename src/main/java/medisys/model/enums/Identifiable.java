@@ -1,4 +1,4 @@
-package medisys.model;
+package medisys.model.enums;
 
 import java.io.Serializable;
 
