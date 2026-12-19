@@ -1,8 +1,9 @@
 package medisys.model;
 
+import java.io.Serializable;
 import java.time.LocalTime;
 
-public class WorkingHours {
+public class WorkingHours implements Serializable {
     private final LocalTime start;
     private final LocalTime end;
 

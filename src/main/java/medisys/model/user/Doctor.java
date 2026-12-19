@@ -13,7 +13,7 @@ public class Doctor extends User{
     Department department;
     private WorkingHours workingHours;
     Double consultationFee;
-
+    private boolean active = true;
 
 
     private static final Set<Permission> PERMISSIONS = Collections.unmodifiableSet(
@@ -96,7 +96,13 @@ public class Doctor extends User{
         }
         this.consultationFee = consultationFee;
     }
-    
+    public boolean isActive() {
+        return active;
+    }
+
+    public void setActive(boolean active) {
+        this.active = active;
+    }
 
     
 
